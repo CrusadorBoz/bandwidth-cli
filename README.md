@@ -10,6 +10,30 @@ same "nearest location" idea as the bozcode web Bandwidth Meter (which uses the
 M-Lab locate API). Download/upload are time-bounded (~10s) and the figure shown
 is the transfer average, not a peak.
 
+![bandwidth CLI sample output](assets/demo.svg)
+
+> Colored output as it appears in the terminal (sample run to the Boston edge).
+> The live gauge bar fills as each transfer runs; the bracketed `[####> ]`
+> shown here is the final frame.
+
+## Install from GitHub
+
+```sh
+git clone https://github.com/CrusadorBoz/bandwidth-cli.git
+cd bandwidth-cli
+./install.sh                 # builds + installs to /usr/local/bin (sudo only if needed)
+```
+
+No-sudo install (e.g. `~/.local/bin`):
+
+```sh
+PREFIX=$HOME/.local ./install.sh
+```
+
+Build prerequisites: a C compiler and libcurl dev headers —
+macOS ships both (`xcode-select --install`); on Debian/Ubuntu run
+`sudo apt install build-essential libcurl4-openssl-dev`.
+
 ## Build
 
 ```sh
