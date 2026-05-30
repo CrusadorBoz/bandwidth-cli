@@ -1,0 +1,6 @@
+# Compiled binary (output of `make` / install.sh)
+/bandwidth
+
+# Packaging build artifacts (keep hand-written DEBIAN/control under pkg/)
+/pkg/*.deb
+/pkg/bandwidth_1.0.0_amd64/usr/

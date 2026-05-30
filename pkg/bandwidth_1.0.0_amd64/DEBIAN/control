@@ -1,0 +1,12 @@
+Package: bandwidth
+Version: 1.0.0
+Section: net
+Priority: optional
+Architecture: amd64
+Depends: libcurl4t64 | libcurl4
+Installed-Size: 52
+Maintainer: Gordon <dowspirit@gmail.com>
+Description: Colorful command-line internet speed test
+ Measures average download/upload throughput and latency to the nearest
+ Cloudflare anycast edge location, printing colored output with a live
+ gauge bar. A simple CLI counterpart to the bozcode web Bandwidth Meter.
