@@ -24,6 +24,9 @@ cd bandwidth-cli
 ./install.sh                 # builds + installs to /usr/local/bin (sudo only if needed)
 ```
 
+For per-OS prerequisites, no-sudo installs, updating via `git pull`, the
+prebuilt `.deb`, and setting up an apt repository, see **[INSTALL.md](INSTALL.md)**.
+
 No-sudo install (e.g. `~/.local/bin`):
 
 ```sh
